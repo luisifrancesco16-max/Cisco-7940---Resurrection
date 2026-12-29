@@ -1,0 +1,93 @@
+{
+  "server_ip": "auto",
+  "auto_provision": true,
+  "first_extension": 101,
+  "timezone_xml": "Central European Standard/Daylight Time",
+  "timezone_cnf": "CET",
+  "enable_sntp": true,
+  "piper_model": "",
+  "voice_speed": 0.95,
+  "voice_pause": 0.35,
+  "voice_polish": true,
+  "trunk": {
+    "enabled": false,
+    "name": "Linea esterna",
+    "server": "",
+    "port": 5060,
+    "user": "",
+    "auth_user": "",
+    "password": "",
+    "realm": "",
+    "number": "",
+    "prefix": "9",
+    "expires": 120,
+    "inbound": "101"
+  },
+  "intercom_enabled": true,
+  "intercom_prefix": "7",
+  "page_all_enabled": true,
+  "page_all_code": "700",
+  "page_all_chime": true,
+  "page_all_jingle": "tre_note",
+  "page_all_file": "",
+  "second_line": "interfono",
+  "intercom_autoanswer_cfg": false,
+  "softphone": {
+    "enabled": false,
+    "ext": "110",
+    "password": "",
+    "in_dev": "",
+    "out_dev": ""
+  },
+  "voicemail_enabled": true,
+  "voicemail_ext": "90",
+  "voicemail_timeout": 25,
+  "voicemail_max": 90,
+  "voicemail_greeting": "",
+  "piper_dir": "",
+  "piper_exe": "",
+  "info_music": true,
+  "info_enabled": true,
+  "info_exts": {
+    "news": "81",
+    "weather": "82",
+    "time": "83",
+    "music": "84"
+  },
+  "alarms": [],
+  "alarm_attempts": 3,
+  "alarm_retry_min": 5,
+  "alarm_repeat": 2,
+  "services_enabled": true,
+  "weather_city": "Rome",
+  "news_feeds": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml"
+    }
+  ],
+  "sync_image": "*",
+  "reboot_variant": 0,
+  "http_port": 8080,
+  "idle_enabled": true,
+  "idle_timeout": 60,
+  "idle_invert": false,
+  "directory_url_enabled": true,
+  "moh_enabled": true,
+  "directory_ext": "0",
+  "tts_command": "",
+  "extra_sip_lines": [],
+  "peers": [],
+  "relay_g711_only": true,
+  "relay_mode": "auto",
+  "ring_max_sec": 5,
+  "stop_w32time": true,
+  "serve_xml": true,
+  "phones": {
+    "0019AABBCCDD": {
+      "ext": "101",
+      "name": "Office",
+      "password": "change-me"
+    }
+  }
+}

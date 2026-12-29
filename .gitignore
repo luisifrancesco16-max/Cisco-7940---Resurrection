@@ -1,0 +1,28 @@
+# --- personal data / runtime files: never commit these ---
+config.json
+config.json.tmp
+crash.log
+status.json
+*.log
+voicemail/
+custom/
+tftp/
+*.wav.tmp
+
+# --- Cisco firmware (copyrighted, do not redistribute) ---
+*.sb2
+*.sbn
+*.loads
+*.bin
+OS79XX.TXT
+
+# --- build output ---
+build/
+build_exe/
+dist/
+*.exe
+*.spec
+__pycache__/
+*.pyc
+*.whl
+_internal/

@@ -1,0 +1,6 @@
+# The program runs with the Python standard library alone (TFTP, SIP, SNTP, HTTP, Tk).
+# These optional packages enable extra features:
+pillow          # wallpapers, idle images, custom logo
+numpy           # faster audio processing, softphone
+sounddevice     # softphone (PC as a phone): microphone and speakers
+piper-tts       # optional natural voice for announcements (otherwise the system voice is used)
